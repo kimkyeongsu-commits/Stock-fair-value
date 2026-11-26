@@ -1,0 +1,8 @@
+pandas
+numpy
+plotly
+streamlit
+yfinance
+pykrx
+finance-datareader
+requests
